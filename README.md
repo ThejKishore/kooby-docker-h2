@@ -14,3 +14,6 @@ Welcome to myapp-kotlin!!
 
      docker build . -t myapp-kotlin
      docker run -p 8080:8080 -it myapp-kotlin
+
+### docker image size
+![docker-img.png](img/docker-img.png)
